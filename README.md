@@ -7,7 +7,7 @@ This project explores sentiment-based trading, machine learning for option prici
 *Barcelona School of Economics · June 2026 · Python*  
 Ali Aydin Karamustafa, Gwyneth Ramos and Apueela Wekulom
 
-[Read the full research report (PDF)](Task%202%20-%20Karamustafa_Ramos_Wekulom.pdf)
+[Read the full research report (PDF)](Report_Karamustafa_Ramos_Wekulom.pdf)
 
 ## Selected results
 
